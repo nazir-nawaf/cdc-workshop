@@ -295,20 +295,22 @@
       </div>
 
       <div class="talk-card">
-        <p class="talk-title">AI-Driven Signal Control Coordination for Mobility Enhancement on Nimitz Highway in Hawaii</p>
-        <p class="talk-speaker">Guohui Zhang, University of Hawaii (16:30 - 17:00)</p>
+        <p class="talk-title">Learning to Control PDEs with Differentiable Predictive Control and Neural Operators</p>
+        <p class="talk-speaker">Jan Drgona, Johns Hopkins University (16:30 - 17:00)</p>
         <p class="talk-desc">
-          Signal timing control at intersections plays an important role in intelligent transportation system operations and management.
-          However, the relationship between signal timing and traffic flow generally has unknown dynamics and is random, since the number
-          of vehicles on the road at any given time is random. This constitutes a dynamic and unknown stochastic system that is generally
-          difficult to model using first-principle approaches. Data-driven modeling methods, particularly those widely used in AI, are
-          therefore needed to establish simple dynamic models between signal timing control and traffic flow, so that system performance
-          can be controlled and optimized in real time. Although significant research on AI modeling and control for transportation systems
-          has been reported in the literature, most studies consider only a few intersections, and real-time 24/7 field implementation has
-          not been achieved because of the lack of comprehensive real-time data and effective interfaces. These shortcomings have limited
-          most current AI mobility research to the simulation level. Moreover, energy efficiency has not been well addressed in these AI-based
-          modeling and control approaches. In this talk, we will present our efforts in developing a 24/7 AI-based solution to model and
-          control a signalized corridor on Nimitz Highway in Honolulu.
+          We present a differentiable programming methodology that combines Differentiable Predictive Control (DPC) with neural
+          operators for learning scalable control policies for partial differential equations (PDEs). DPC reformulates parametric
+          model predictive control as an offline gradient-based policy optimization problem, enabling policies to be optimized by
+          backpropagating objectives and constraint penalties through differentiable PDE solvers and surrogates. To overcome the
+          limitations of fixed-dimensional policy representations, we further cast PDE control as an operator learning problem that
+          maps state fields to continuous control functions, enabling policies that naturally adapt to varying sensor, actuator,
+          and multi-agent configurations. Remarkably, policies trained on small agent populations exhibit cardinality invariance,
+          enabling zero-shot transfer to significantly larger populations and robustness to partial agent failure. We demonstrate
+          the methodology on tracking, stabilization, and density transport across linear, nonlinear, chaotic, and turbulent PDE systems.
+          The proposed framework offers a promising avenue for scalable control of macroscopic PDE-based traffic flow models for
+          congestion mitigation, adaptive traffic signal coordination, and connected vehicle control. In particular,
+          cardinality-invariant neural operator policies could enable scalable and transferable control strategies across
+          transportation networks with varying traffic densities, infrastructure configurations, and connected vehicle penetration rates.
         </p>
       </div>
 
